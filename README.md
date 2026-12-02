@@ -1,8 +1,8 @@
 # [UNiXextend](https://github.com/UNiXMIT/UNiXextend)
-## [AcuCOBOL-GT extend Documentation](https://docs.rocketsoftware.com/bundle?labelkey=prod_acucobol_gt)
+## [AcuCOBOL-GT extend Documentation](https://docs.rocketsoftware.com/r/product-families/cobol/acucobol-gt)
 
-- [Rocket ACUCOBOL-GT Extension for VSCode](https://docs.rocketsoftware.com/bundle?labelkey=prod_acucobol_gt&name_filter.value=Visual+Studio+Code)
-- [AcuCOBOL-GT extend Release Notes](https://docs.rocketsoftware.com/bundle?labelkey=prod_acucobol_gt&name_filter.value=Release+Notes)
+- [Rocket ACUCOBOL-GT Extension for VSCode](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=ACUCOBOL-GT+Extension)
+- [AcuCOBOL-GT extend Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=last_publication&query=Release+Notes)
 - [AcuCommunity](https://community.rocketsoftware.com/rocket-acucobol-29)
 - [Documentation](#documentation)
 - [Product Machine Keys](#product-machine-keys)

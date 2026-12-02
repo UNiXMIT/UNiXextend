@@ -16,4 +16,4 @@ ACUCOBOL-GT Version x.y.z Documentation Set > ACUCOBOL-GT Reference Manual
 
 The AcuCOBOL-GT extend Documentation and Release Notes are available here:    
 https://docs.rocketsoftware.com/r/product-families/cobol/acucobol-gt  
-https://docs.rocketsoftware.com/search?query=%22Release+Notes%22&value-filters=prod~ACUCOBOL-GT&sort=last_publication 
+https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=last_publication&query=Release+Notes 
