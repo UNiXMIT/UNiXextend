@@ -13,7 +13,7 @@
 - [File Status Codes](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=File+Status+Codes)
 - [Compiler Options](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Compiler+Options)
 - [Runtime Options](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Runtime+Options)
-- [Licence File Names](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=License+File+Names)
+- [License File Names](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=License+File+Names)
 - [Limits and Ranges](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Limits+and+Ranges)
 - [Memory Handling Descriptions](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Memory+Handling+Descriptions)
 - [Machine Key Mismatch](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Machine+Key+Mismatch)
