@@ -1,8 +1,8 @@
 # [UNiXextend](https://github.com/UNiXMIT/UNiXextend)
 ## [AcuCOBOL-GT extend Documentation](https://docs.rocketsoftware.com/r/product-families/cobol/acucobol-gt)
 
-- [Rocket ACUCOBOL-GT Extension for VSCode](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=ACUCOBOL-GT+Extension)
-- [AcuCOBOL-GT extend Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=last_publication&query=Release+Notes)
+- [Rocket ACUCOBOL-GT Extension for VSCode](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT*ft%253AisPublication~true*ft%253AisArticle~false&sort=relevance&query=ACUCOBOL-GT+Extension)
+- [AcuCOBOL-GT extend Release Notes](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT*ft%253AisPublication~true*ft%253AisArticle~false&sort=last_publication&query=Release+Notes)
 - [AcuCommunity](https://community.rocketsoftware.com/rocket-acucobol-29)
 - [Documentation](#documentation)
 - [Product Machine Keys](#product-machine-keys)
@@ -10,13 +10,13 @@
   - [LINUX](#linux) 
 
 ## Documentation
-- [File Status Codes](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=File+Status+Codes)
-- [Compiler Options](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Compiler+Options)
-- [Runtime Options](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Runtime+Options)
-- [License File Names](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=License+File+Names)
-- [Limits and Ranges](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Limits+and+Ranges)
-- [Memory Handling Descriptions](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Memory+Handling+Descriptions)
-- [Machine Key Mismatch](https://docs.rocketsoftware.com/search?labelkey=prod_acucobol_gt&q=Machine+Key+Mismatch)
+- [Table of Codes](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=Table+of+Codes)
+- [Compiler Options](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=Compiler+Options)
+- [Runtime Options](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=Runtime+Options)
+- [License File Names](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=License+File+Names)
+- [Limits and Ranges](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=Limits+and+Ranges)
+- [Memory Handling Descriptions](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=Memory+Handling+Descriptions)
+- [Machine Key Mismatch](https://docs.rocketsoftware.com/search?value-filters=prod~ACUCOBOL-GT&sort=relevance&query=Machine+Key+Mismatch)
 
 ## Product Machine Keys
 ### Windows
