@@ -275,7 +275,7 @@ CC1040     value "18Space Opera     Soule    Charles        Light of the
 CC1040-    " Jedi                    Century                   05/01/202
 CC1040-    "1".
 CC1040   05 filler                           pic x(120)
-CC1040     value "19Science Fiction SchätzingFrank          Limit
+CC1040     value "19Science Fiction Schï¿½tzingFrank          Limit
 CC1040-    "                         Kiepenheuer & Witsch      05/10/200
 CC1040-    "9".
 CC1040   05 filler                           pic x(120)
@@ -1243,7 +1243,7 @@ CC1050       row-heights     = ( 0 )                                            
       * This should be one of the last properties to be set, 
       * because when the runtime is notified that this property is set is when it actually loads the values.   
       *
-      * As of the time of this writing (December 2020), Microsoft’s recommended key name follows this pattern:
+      * As of the time of this writing (December 2020), Microsoftï¿½s recommended key name follows this pattern:
       * HKEY_CURRENT_USER\Software\company\product\version\...
       * where "..."" would be some unique name for the particular grid (perhaps program-name\grid-name).  
       * Example:

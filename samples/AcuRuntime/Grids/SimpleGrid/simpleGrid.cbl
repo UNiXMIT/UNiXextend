@@ -13,15 +13,15 @@
 
        01 GRID-DATA-TABLE.
          05 FILLER                           PIC X(50)
-           VALUE "ID   NAME                CITY             BALANCE".
+           VALUE "ID   NAME                DATE             BALANCE".
          05 FILLER                           PIC X(50)
-           VALUE "1001 Alice Smith         London            1250.00".
+           VALUE "1001 Alice Smith         14/03/2025        1250.00".
          05 FILLER                           PIC X(50)
-           VALUE "1002 Bob Jones           Manchester         980.50".
+           VALUE "1002 Bob Jones           02/11/2025         980.50".
          05 FILLER                           PIC X(50)
-           VALUE "1003 Carol White         Leeds             3400.75".
+           VALUE "1003 Carol White         27/06/2023        3400.75".
          05 FILLER                           PIC X(50)
-           VALUE "1004 David Brown         Bristol            150.00".
+           VALUE "1004 David Brown         09/01/2026         150.00".
 
        01 GRID-DATA-TBL REDEFINES GRID-DATA-TABLE.
          05 GRID-RECORD OCCURS MAX-ROWS TIMES      PIC X(50).
@@ -33,7 +33,7 @@
                SIZE 60 LINES 5
                DATA-COLUMNS        (1, 6, 26, 43)
                DISPLAY-COLUMNS     (1, 8, 30, 47)
-               SORT-TYPES          ("9", "X", "X", "9")
+               SORT-TYPES          ("9", "X", "D(DMY)", "9")
                HALIGNMENT          ("L", "L", "L", "R")
                COLUMN-DIVIDERS     (1, 1, 1)
                DIVIDER-COLOR       BRIGHT-RED
